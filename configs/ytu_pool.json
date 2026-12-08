@@ -1,0 +1,19 @@
+{
+  "name": "YTU MARINE wave basin (Davutpasa, Istanbul)",
+  "frame": "basin survey frame: x along the 33.12 m length, y across the 28.85 m width, z up from the basin floor; origin at the right-back corner",
+  "basin_m": [33.12, 28.85],
+  "usable_x_max_m": 29.0,
+  "water_depth_m": 1.0,
+  "tag_height_m": 1.10,
+  "anchors": {
+    "A01": [24.265,  9.737, 7.016],
+    "A02": [24.277, 21.750, 7.015],
+    "A03": [18.267, 15.487, 6.979],
+    "A04": [12.250, 21.757, 7.011],
+    "A05": [12.256,  9.686, 7.022],
+    "A06": [ 4.490, -0.078, 2.175],
+    "A07": [28.222, -0.032, 2.185],
+    "A08": [29.007, 28.793, 2.193],
+    "A09": [ 4.579, 28.750, 2.167]
+  }
+}
