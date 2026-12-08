@@ -17,7 +17,7 @@ that is presented in class: how a Jetson-based boat streams its sensors, how com
 what protects the boat when they don't, and what four real autonomous runs look like.
 
 > [!NOTE]
-> **Work in progress, shared with permission.** This is a reduced, public slice of an ongoing industrial project.
+> **Work in progress, shared with permission.** This is a reduced, public slice of an ongoing D7 project.
 > It contains four sample runs and the communication structure. The boat's identified model is **classified**:
 > its parameters are pulled at runtime from a private source and are not in this repository (see
 > [`advisor_nav/model.py`](advisor_nav/model.py)). Everything except the model-based offset analysis runs without it.
